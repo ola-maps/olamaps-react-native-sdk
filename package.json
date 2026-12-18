@@ -1,0 +1,98 @@
+{
+  "name": "olamaps-react-native-sdk",
+  "version": "1.0.0",
+  "description": "Ola Maps React Native SDK",
+  "files": [
+    "dist/*",
+    "README.md",
+    "LICENSE.txt"
+  ],
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.mts",
+        "default": "./dist/index.mjs"
+      },
+      "require": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      }
+    },
+    "./client": {
+      "import": {
+        "types": "./dist/client.d.mts",
+        "default": "./dist/client.mjs"
+      },
+      "require": {
+        "types": "./dist/client.d.ts",
+        "default": "./dist/client.js"
+      }
+    },
+    "./hooks": {
+      "import": {
+        "types": "./dist/hooks.d.mts",
+        "default": "./dist/hooks.mjs"
+      },
+      "require": {
+        "types": "./dist/hooks.d.ts",
+        "default": "./dist/hooks.js"
+      }
+    },
+    "./package.json": "./package.json"
+  },
+  "typesVersions": {
+    "*": {
+      "client": [
+        "./dist/client.d.ts"
+      ],
+      "hooks": [
+        "./dist/hooks.d.ts"
+      ]
+    }
+  },
+  "sideEffects": false,
+  "homepage": "https://maps.olakrutrim.com",
+  "bugs": {
+    "url": "https://github.com/ola-maps/olamaps-react-native-sdk/issues/"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git://github.com/ola-maps/olamaps-react-native-sdk.git"
+  },
+  "license": "SEE LICENSE IN LICENSE.txt",
+  "dependencies": {
+    "@types/geojson": "^7946.0.16"
+  },
+  "peerDependencies": {
+    "@maplibre/maplibre-react-native": ">=11.0.0",
+    "react": ">=18.2.0",
+    "react-native": ">=0.76.0"
+  },
+  "peerDependenciesMeta": {
+    "@maplibre/maplibre-react-native": {
+      "optional": true
+    },
+    "react": {
+      "optional": true
+    },
+    "react-native": {
+      "optional": true
+    }
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "olamaps",
+    "olamaps-react-native",
+    "olamaps-react-native-sdk",
+    "react-native",
+    "maps",
+    "india-maps",
+    "ola-maps",
+    "olamaps-official"
+  ]
+}
